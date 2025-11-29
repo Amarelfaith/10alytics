@@ -123,7 +123,7 @@ st.success(f"With these reforms → Risk drops to **{new_prob:.1f}%** (–{distr
 if new_prob < 40:
     st.balloons()
 
-st.caption("DebtWatch Africa • Built live with Grok • 10Alytics Global Hackathon 2025")
+st.caption("DebtWatch Africa • 10Alytics Global Hackathon 2025")
 
 # ADD THIS AT THE END OF app.py (after the SHAP force plot)
 # === ADD THIS EXACT BLOCK TO app.py (replace your old SHAP section) ===
